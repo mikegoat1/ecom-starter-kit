@@ -2,60 +2,21 @@
 
 ### NestJS API · Next.js 16 Storefront · TypeScript · PostgreSQL
 
-> **Skip 3–4 weeks of boilerplate.** Production-ready full-stack e-commerce with clean Domain-Driven Design, a swappable plugin architecture, and safe-by-default checkout.
+A customizable storefront and order API built with Next.js, NestJS, TypeScript and PostgreSQL. Acme Supply Co. is a fictional demo store.
 
-<div align="center">
+[Discuss your store with Michael on Contra](https://contra.com/mikegoat1_l8kc4h75/work)
 
-[![Purchase on Upwork](https://img.shields.io/badge/Purchase%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](UPWORK_LISTING_URL)
-&nbsp;
-[![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com)
-[![Next.js](https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
+![Desktop product selection and mobile receipt](showcase/cover.png)
 
-</div>
+## Shopping on desktop and mobile
 
----
+| Step | Desktop | Mobile |
+|---|---|---|
+| Choose a product variant | [Product page](showcase/desktop-product.png) | [Product page](showcase/mobile-product.png) |
+| Review the discounted total | [Checkout](showcase/desktop-checkout.png) | [Checkout](showcase/mobile-checkout.png) |
+| Confirm the order | [Receipt](showcase/desktop-receipt.png) | [Receipt](showcase/mobile-receipt.png) |
 
-## Demo
-
-<!-- Add demo video embed here once recorded -->
-> 📹 **[Watch the demo →](DEMO_VIDEO_URL)**
->
-> *3-min walkthrough: storefront browse → discount code at checkout → order confirmation → admin panel → Swagger UI*
-
----
-
-## Screenshots
-
-<table>
-  <tr>
-    <td><img src="screenshots/storefront-home.png" alt="Storefront" width="400"/></td>
-    <td><img src="screenshots/product-detail.png" alt="Product Detail" width="400"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Storefront — product listing</b></td>
-    <td align="center"><b>Product detail + add to cart</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/checkout.png" alt="Checkout" width="400"/></td>
-    <td><img src="screenshots/admin-orders.png" alt="Admin" width="400"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Checkout with discount codes</b></td>
-    <td align="center"><b>Admin — order management</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/swagger.png" alt="Swagger UI" width="400"/></td>
-    <td><img src="screenshots/admin-products.png" alt="Admin Products" width="400"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Swagger / OpenAPI UI at <code>/api/docs</code></b></td>
-    <td align="center"><b>Admin — product management</b></td>
-  </tr>
-</table>
-
----
+I tested cart changes across reloads and checked that the discounted total matched the receipt. These examples use fictional data and manual payment in a local test environment.
 
 ## What's Included
 
@@ -64,7 +25,7 @@
 |---|---|
 | Auth | JWT register/login, role-based access control (`admin` + `customer`) |
 | Product Catalog | Products, variants, categories — paginated, filterable, full CRUD |
-| Shopping Cart | Server-side price validation — client can never manipulate prices |
+| Shopping Cart | Server-side price validation — prices come from the catalog |
 | Checkout | Idempotency + no-oversell inventory reservation with automatic rollback |
 | Orders | User order history + admin list/detail/status management |
 | Discount Codes | DB-driven — percentage, fixed amount, free shipping; expiry + redemption caps |
@@ -76,7 +37,7 @@
 ### Frontend — Next.js 16 Storefront
 | Feature | Details |
 |---|---|
-| Product Pages | SSG + ISR — fast, SEO-friendly, auto-revalidates |
+| Product Pages | Request-time rendering with product metadata |
 | Cart | Guest cart (localStorage) replays into authed cart on login |
 | Checkout Flow | Pluggable payment method selector |
 | Account | Order history for authenticated users |
@@ -111,7 +72,7 @@ packages/
 
 <div align="center">
 
-### [→ Purchase on Upwork](UPWORK_LISTING_URL)
+[Ask about a package on Contra](https://contra.com/mikegoat1_l8kc4h75/work)
 
 </div>
 
@@ -155,6 +116,4 @@ pnpm dev
 
 ## Questions?
 
-Open an issue in this repo or message via the Upwork listing.
-
-[![Purchase on Upwork](https://img.shields.io/badge/Purchase%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](UPWORK_LISTING_URL)
+[Contact Michael on Contra](https://contra.com/mikegoat1_l8kc4h75/work) to discuss setup, customization or integration work. Please keep private store information out of public issues.
